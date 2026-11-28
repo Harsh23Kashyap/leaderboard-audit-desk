@@ -1,0 +1,177 @@
+{
+  "rule": "SHA256(clarke-topics-v1:+source topic ID);first13 diagnostic,next30 primary heldout",
+  "topics": [
+    {
+      "topic_sha256": "0a1d2c866ea5a3e8dc5a9e3f034859ccdced7ed099d2f7ffa320e496a74ce260",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "171bd6e9d841c354a73b1b389865700a6452b9392d5ca37ebc337856d3881c6d",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "e9cf8e1427cb1e44aa7c1290395db5563983ee07fb9a75f4d75a1abdd55d4dc3",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "da8b37abdcb6d2bbfd225c6e091087f9445320c829641324def4241d3b2acc81",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "37ac8f8a542d3697514feb63b8560f0f607b964b339b60681de1e327711e572a",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "7428fd2b36762565218fd799adceccf74f4dd811f34a43979a443357fde52741",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "0095a0edeea09c7878d69db64bb3f4cabdb5b7669c520f1d7124b8738c01d220",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "fdf15dfe8ffff5d93a753b79d37eef7a34d263fc6ed2655669c49edc32cac6a5",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "81f97fad737f38b6c2242d80b833c54aa59f0c34a834e6c1814ee68584586449",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "7177b36003ceda334d2b5908df187aad5cad446d62505cae43198b4fd5d8a426",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "90484c51f5741b321d03b6df7694bcaa178f3e5050e6be69e8454db21eb30104",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "3b0c19adaa23ecb87ffde3cffaf325eaf43eb33f7af43816d56184ba9491bf60",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "43e667d67d984d178ef0b6a09f1def600e83055e9fd5d409b1585a45332fd26c",
+      "split": "diagnostic"
+    },
+    {
+      "topic_sha256": "7e5fffefd8827016bb2d3267d2881e140d98ec2677edca7cd231ab0883a4cfb5",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "f127825dafc5b61f28a13b0a5f1831be487c9ada0ef74516fe3f2b78d9c2afa8",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "8db379998af388cc9ba42c5f1d0fb0ec12a86ebbf40855c83ed8b5519f522cfd",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "26b018b380762423f810fb23280880f3322ca2fc85e1089458b1edd57e7d748e",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "70673afbda7c78d0e4fc78b79379ac39e3ffd1fc2da18bba1d887a135bce81eb",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "0521de838bd937c117a0b18da9c467493f0ea48d48f8fc7bcf45a22f136bbac1",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "d9a380cb6a3b22234457e482e7bb0dc9ae84a6ae59c7d41095361d0853b5bd33",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "a4996a1d7e0aca942585394b877b439edd92b317158555d5d85ad99996d8b00d",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "5f0581feebda9681c46bde35f210abf292dd510070eb2c8ec0bc6e353dd7f8b8",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "02475eaac672fea0d194e66eeef4087ff2aabbeb0be0b8e10df6de44a9928ba0",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "5c3ce979fb7337abc6801b0edc4108101d0474caeb123ff1863567c033696c4f",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "9b11a60cdfcd04ddaaa6e8cbd5a9b06302799a3fa935aec730836c8f43f08b22",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "9e6bc99193d34d36bbec84ed303680bf28eac575933aeaa51cca0a018805b573",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "209140027dc50fda17be6234775a12c63f964f803a15475c78d8d55dbf191b61",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "f4611ac840519af9618ca26d5ab78b64d57be9555c83a5b88e89a45f47911f28",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "581f4847a520b104395338437c4cef1594318f314d9b6b7b9071f65278d5f76f",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "451e90584a99cf5f8710a1d6672025f8e0e5466076de863aa945d3ec62c88543",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "99c42e947caa801baf19643ac0a868107863dd97e4923dd714ae56650af89c6f",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "88e2b4c18268e9527d7e48d57ffbb6fc5625cad301af207f67933db9aca8656d",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "26b63434163e33a40eb687ca702cc8799d5428f31ba4f893bf10e1f62ba523be",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "5bfd129a04b09e4006d5634fc588f6d21ab020d7a8db8d67ea69fd041ca8c85c",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "66a7aac62aaf2b52131b5cfcc34ed4a1d099b8c3eea88a9f8885909779188150",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "4916b1748474267fad9ba5452b8d412a3e23decff906c57da2285ab56554aba5",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "521fc4ec954e701d57596673e7d4a014d0e5abce38f6301e627bd8b5983f7a90",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "4a13c8f1604b39e9d260e87662c05e598a1e8f15ce799164e744a5a8868277f5",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "d4b57c500235371543f30cf0f13ef09cd65f290109c97fa251745e9416437d6c",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "6fe8767161561e7b036c7c66ed375be432fe4e301d808652b811ad7b1419598b",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "7da242830411789e9b089ec11c246fd6bcc7c0bd411ed973e08eb533872a5576",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "d9b7052c84600dc7f295ae8e9617d0eb1b6cd20999f588c0f53eaffee0d02381",
+      "split": "heldout"
+    },
+    {
+      "topic_sha256": "5c2a4c68bdbb8111b0ef14a12c4de67be5aa0291a181c936781952e6555a429e",
+      "split": "heldout"
+    }
+  ]
+}

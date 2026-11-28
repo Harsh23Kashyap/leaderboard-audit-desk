@@ -1,0 +1,235 @@
+{
+  "revision": "6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3",
+  "cap_bytes": 134217728,
+  "unique_numeric_file_bytes": 98288509,
+  "new_full_file_body_bytes_this_run": 97181218,
+  "byte_scope": "This numeric-file acquisition; excludes earlier source reading/format probes.",
+  "files": [
+    {
+      "path": "Compatibility/Output/dl19.binary.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.binary.compatibility",
+      "bytes": 63236,
+      "git_blob_sha1": "9cc3f22a2e784b9024c62305748c52cae3d92669",
+      "sha256": "aac4a9b12ddc642d3b3957ab5bb88ac835c0f344fcacc48ef3de97b66485a383",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_binary.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.exam_binary.compatibility",
+      "bytes": 64637,
+      "git_blob_sha1": "7968b05c3d6b1d8c8fccf602488e3c6549a7f818",
+      "sha256": "9284a5339da31d791759d0e12c80c402ff1ed668e98149216c19925e374e1c90",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_graded_max.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.exam_graded_max.compatibility",
+      "bytes": 63849,
+      "git_blob_sha1": "60917049ce0fae5504d264018e23d28b09977765",
+      "sha256": "3e457878cc770489b84af093f367be3c8b6492de544ded2cdd74107e8574d63f",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_graded_mean.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.exam_graded_mean.compatibility",
+      "bytes": 64558,
+      "git_blob_sha1": "a9e94e5cf047ae5a26dec7c976cd25fc0a46cbc9",
+      "sha256": "404c7a91aa2e43557101b7a89b97dc2bc29f0ea708477add4ef66fabea48f9b0",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_all.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_all.compatibility",
+      "bytes": 64453,
+      "git_blob_sha1": "dd446a6af3af980c147bb352d26dac8521e86924",
+      "sha256": "e9d78389ddfa0a907e179dcc1e3eef0c9e081c315472f9f6f0bc2aec4d641dfa",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_all_strict.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_all_strict.compatibility",
+      "bytes": 64199,
+      "git_blob_sha1": "9acf274f337a0914d6db50ac414e6a467927222c",
+      "sha256": "4f878ca9df16c3ba59cfe720f4f1178d6ae2fdefca65de59b27820b1b85c212c",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_vital.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_vital.compatibility",
+      "bytes": 64388,
+      "git_blob_sha1": "27d1c73c3ae0f5fa43910d80936a354055cb7ea1",
+      "sha256": "1da3d03d31082c36b8fe98b4998511c36b66d086f9ad31bd6601db8748145a1d",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_vital_strict.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_vital_strict.compatibility",
+      "bytes": 63938,
+      "git_blob_sha1": "f91120251b778747dd40339d09cb55b065d9dbb7",
+      "sha256": "218dfdaf8572a978537a30f30144df98a4728c651d48655aefedc8f51cabeeb1",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_weighted.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_weighted.compatibility",
+      "bytes": 64478,
+      "git_blob_sha1": "b9cebf44b42260f624e6fac7174e08a7f408daa5",
+      "sha256": "5fccc6af6a40875cd6413c84e90ba800f426667ac4e685e2fac25b8ec340e1fc",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_weighted_strict.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.nuggets_weighted_strict.compatibility",
+      "bytes": 64298,
+      "git_blob_sha1": "1887fe6e410d1c71f95bc3d5fd10710cc8da8495",
+      "sha256": "5bb85608183845bb8c5c78b5ecec71e8bc31859c8e3b69eb3db1f2e7c81ef668",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.original.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.original.compatibility",
+      "bytes": 63396,
+      "git_blob_sha1": "d8156ddc72019e445b6c50d1426b3e42d1d61537",
+      "sha256": "b727c5c05041351b37f6817a2d6b60adff1b9a601fa5d5ba5a94732dfec0a0c5",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.preferences.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.preferences.compatibility",
+      "bytes": 64184,
+      "git_blob_sha1": "9016620585ddf43a7b5628b791790433931c2d40",
+      "sha256": "cbd6f31b51019c2c01fc246fc331e4b8761002551a421d77d6c522068633773f",
+      "reused": false
+    },
+    {
+      "path": "Compatibility/Output/dl19.umbrela_zeroshot.compatibility",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/Compatibility/Output/dl19.umbrela_zeroshot.compatibility",
+      "bytes": 63644,
+      "git_blob_sha1": "1fc5ad5e6a82df57ec97d82f2abb4d58f78a38d8",
+      "sha256": "d7fee40d98722a8ac713a57b4bf0392b4d9740d0f823efd8663b2e7d1b5bf7c0",
+      "reused": false
+    },
+    {
+      "path": "data/qrels.dl19-passage.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/data/qrels.dl19-passage.txt",
+      "bytes": 187092,
+      "git_blob_sha1": "031d19586a5278da3e16ea6998b0c8447cd99ed6",
+      "sha256": "8a1f10d550732e4cd91d7fc49846a3784de4040972f583e69285a88f3c5fee92",
+      "reused": true
+    },
+    {
+      "path": "raw qrels/gpt-4o/umbrela/umbrela_dl19.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/raw%20qrels/gpt-4o/umbrela/umbrela_dl19.txt",
+      "bytes": 177832,
+      "git_blob_sha1": "d8eacad6f63a8cbd8852b6018fd1ff906a87c2e7",
+      "sha256": "155783878405b53fa6b1c067cb26434a163ff3de6dcf4f3fcfffef617d6a92bb",
+      "reused": true
+    },
+    {
+      "path": "raw qrels/llama3.2/binary/binary_llama3.2_dl19.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/raw%20qrels/llama3.2/binary/binary_llama3.2_dl19.txt",
+      "bytes": 177832,
+      "git_blob_sha1": "665bd6db2b829c5acc62d98aea9d2847909c5696",
+      "sha256": "2c3aa73c78856299f888538db6cd6c1c0e222573c73929ef050873a7a126415c",
+      "reused": false
+    },
+    {
+      "path": "raw qrels/llama3.2/umbrela/umbrella_llama3.2_dl19.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/raw%20qrels/llama3.2/umbrela/umbrella_llama3.2_dl19.txt",
+      "bytes": 742367,
+      "git_blob_sha1": "1949b13f80f73b82dbc959dc9eaf7d557efd5a9d",
+      "sha256": "3bb3f371deb1e6ed9d6b030b6b13d2d437fed391db8288775046435f57baa481",
+      "reused": true
+    },
+    {
+      "path": "runs/dl19.ndcg_cut10",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19.ndcg_cut10",
+      "bytes": 42965,
+      "git_blob_sha1": "9d8750759759aead31d20554f4dcd6f8dc86029c",
+      "sha256": "f6e4fd5f6e89b72403e2fee917a897a087c6d8be521405f77ca90850b9e073d6",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.TUW19-p1-re.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.TUW19-p1-re.txt",
+      "bytes": 10130523,
+      "git_blob_sha1": "5960c5596d8ae78a6b0d8fc291c0fc3a7b35ab3c",
+      "sha256": "e0674f4b45a7600d51ee7458c75ced6364eeefa911718196dbfdc7e0534d9f14",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.TUW19-p2-re.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.TUW19-p2-re.txt",
+      "bytes": 10189125,
+      "git_blob_sha1": "8083e38fc27e55c3780e03bb310db2f8bb231b32",
+      "sha256": "80f5c40e12236cb6e2c9d680827f6b99bd38b0dd8882633c88e31cba47191b87",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.bm25base_p.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.bm25base_p.txt",
+      "bytes": 8444716,
+      "git_blob_sha1": "d85f51c9e052a7dc8fa4d7726f462aef17454c08",
+      "sha256": "5031464715b360ad25c542042dd97e34e42d8d62f5a1cff288fcf67f148cc6ad",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.bm25tuned_ax_p.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.bm25tuned_ax_p.txt",
+      "bytes": 9390005,
+      "git_blob_sha1": "7b62ed33c2a394d6704441bb0967f396a517020b",
+      "sha256": "19ad08ec9fe8d14d1d3fa770fa379aec4a4d05a9eafaa141dbfe25e80f1c4099",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.bm25tuned_prf_p.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.bm25tuned_prf_p.txt",
+      "bytes": 9529286,
+      "git_blob_sha1": "c2624cadd8380456a0fe064ba97d8ea190f1b734",
+      "sha256": "b28930a1c741b46ded40f37aef26a45de19ca6ff022b7627ab17f7d106951ba3",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.idst_bert_p1.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.idst_bert_p1.txt",
+      "bytes": 11381571,
+      "git_blob_sha1": "8a928f8e3b14fc40e88fb5df569366568cc3166f",
+      "sha256": "c1b1c3a2275bbcc5bd03cb3b62984a377e899e6acabe865410f6eb546a1adbfe",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.idst_bert_p2.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.idst_bert_p2.txt",
+      "bytes": 11354482,
+      "git_blob_sha1": "f0548dc7d1b9b3ca614832f3e469726b565f2420",
+      "sha256": "85173d6fb7f0af5c9e8ccc1aa8b8651c28fca1608eda8006f5af19620cbf7c45",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.ms_duet_passage.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.ms_duet_passage.txt",
+      "bytes": 10233469,
+      "git_blob_sha1": "36c5a48a89c2d84f16e0d357845b525b76921144",
+      "sha256": "97dd932cad869acf29e0939415c13538b1473f55a9e9f22342b07dd44e6533fb",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.srchvrs_ps_run1.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.srchvrs_ps_run1.txt",
+      "bytes": 9001615,
+      "git_blob_sha1": "a77ab9a37ce7a0f7dcebf73a32b9944dc590456b",
+      "sha256": "01f17d0cfebbbe1eea62d65280aa0f0a9e774d648e8011c74718b5b2842897f0",
+      "reused": false
+    },
+    {
+      "path": "runs/dl19/input.test1.txt",
+      "source_url": "https://raw.githubusercontent.com/Narabzad/llm-relevance-judgement-comparison/6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3/runs/dl19/input.test1.txt",
+      "bytes": 6472371,
+      "git_blob_sha1": "1995054cd2c151dc25795f566813650fa9a90f1b",
+      "sha256": "37beff6c323885cdca44f2cf3981dfba19f3bf152029db2918a4d41ac05f4323",
+      "reused": false
+    }
+  ],
+  "upstream_files_published": false,
+  "system_scores_computed": false
+}

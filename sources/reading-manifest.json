@@ -1,0 +1,37 @@
+{
+  "benchmark.pdf": {
+    "bytes": 2334907,
+    "sha256": "db09e23d1d7683a2e770539a118b21f857351cea0815f3f908005832353fe605",
+    "lines": null
+  },
+  "circularity.pdf": {
+    "bytes": 1946976,
+    "sha256": "6e2fe9b814e6fe4edd8494e29e1eb203e8cb8eb5c05d506f326096a27f95e0cc",
+    "lines": null
+  },
+  "README.md": {
+    "bytes": 7315,
+    "sha256": "79a85c06b7e1a35fce9d01fc489f571135d4b9b23260dc929de05364124692fe",
+    "lines": 172
+  },
+  "compatibility-README.md": {
+    "bytes": 469,
+    "sha256": "db745e2ba3f046112fac93834ac1a8b7d033c0172096079619b9ae3d062d7004",
+    "lines": 8
+  },
+  "compatibility.py": {
+    "bytes": 4449,
+    "sha256": "1c42e9f0b1cf887a81942099e9b4a1dfb95b5cf6be602f262e6c76ef4d072f5d",
+    "lines": 138
+  },
+  "compatibility-all.sh": {
+    "bytes": 2049,
+    "sha256": "78de46b4540a107593a9de985c461dcc5e745a1d34859178708d8fdb1e6d0d79",
+    "lines": 64
+  },
+  "run_umbrela.py": {
+    "bytes": 3627,
+    "sha256": "d8a9ce387d8d5a66c25212db1ceaf5d9bd0f4a2770b321878fa19b2d737b7c77",
+    "lines": 93
+  }
+}

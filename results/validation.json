@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "public_curves_recounted": 72,
+  "paired_bootstrap_draws_recounted": 1000,
+  "local_source_check": {
+    "available": true,
+    "independent_scalar_source_scores": 160820,
+    "selection_digests_recounted": true
+  },
+  "raw_upstream_inputs_published": false
+}

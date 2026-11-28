@@ -1,0 +1,8 @@
+{
+  "version": "0.5.11",
+  "license": null,
+  "project_urls": {
+    "Download": "https://github.com/terrierteam/pytrec_eval/releases",
+    "Homepage": "https://github.com/terrierteam/pytrec_eval"
+  }
+}

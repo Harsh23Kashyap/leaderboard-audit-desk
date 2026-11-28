@@ -1,0 +1,247 @@
+{
+  "revision": "6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3",
+  "selection_rule": "SHA256(clarke-runs-v1: + full path), first10; first5 exposure, next5 heldout",
+  "exposure_systems": [
+    "runs/dl19/input.idst_bert_p2.txt",
+    "runs/dl19/input.idst_bert_p1.txt",
+    "runs/dl19/input.bm25base_p.txt",
+    "runs/dl19/input.bm25tuned_prf_p.txt",
+    "runs/dl19/input.ms_duet_passage.txt"
+  ],
+  "heldout_systems": [
+    "runs/dl19/input.srchvrs_ps_run1.txt",
+    "runs/dl19/input.bm25tuned_ax_p.txt",
+    "runs/dl19/input.TUW19-p2-re.txt",
+    "runs/dl19/input.TUW19-p1-re.txt",
+    "runs/dl19/input.test1.txt"
+  ],
+  "cap_bytes": 134217728,
+  "expected_bytes": 98288509,
+  "files": [
+    {
+      "path": "Compatibility/Output/dl19.binary.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cc3f22a2e784b9024c62305748c52cae3d92669",
+      "size": 63236,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/9cc3f22a2e784b9024c62305748c52cae3d92669"
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_binary.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7968b05c3d6b1d8c8fccf602488e3c6549a7f818",
+      "size": 64637,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/7968b05c3d6b1d8c8fccf602488e3c6549a7f818"
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_graded_max.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60917049ce0fae5504d264018e23d28b09977765",
+      "size": 63849,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/60917049ce0fae5504d264018e23d28b09977765"
+    },
+    {
+      "path": "Compatibility/Output/dl19.exam_graded_mean.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9e94e5cf047ae5a26dec7c976cd25fc0a46cbc9",
+      "size": 64558,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/a9e94e5cf047ae5a26dec7c976cd25fc0a46cbc9"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_all.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd446a6af3af980c147bb352d26dac8521e86924",
+      "size": 64453,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/dd446a6af3af980c147bb352d26dac8521e86924"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_all_strict.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9acf274f337a0914d6db50ac414e6a467927222c",
+      "size": 64199,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/9acf274f337a0914d6db50ac414e6a467927222c"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_vital.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27d1c73c3ae0f5fa43910d80936a354055cb7ea1",
+      "size": 64388,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/27d1c73c3ae0f5fa43910d80936a354055cb7ea1"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_vital_strict.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f91120251b778747dd40339d09cb55b065d9dbb7",
+      "size": 63938,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/f91120251b778747dd40339d09cb55b065d9dbb7"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_weighted.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9cebf44b42260f624e6fac7174e08a7f408daa5",
+      "size": 64478,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/b9cebf44b42260f624e6fac7174e08a7f408daa5"
+    },
+    {
+      "path": "Compatibility/Output/dl19.nuggets_weighted_strict.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1887fe6e410d1c71f95bc3d5fd10710cc8da8495",
+      "size": 64298,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/1887fe6e410d1c71f95bc3d5fd10710cc8da8495"
+    },
+    {
+      "path": "Compatibility/Output/dl19.original.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8156ddc72019e445b6c50d1426b3e42d1d61537",
+      "size": 63396,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/d8156ddc72019e445b6c50d1426b3e42d1d61537"
+    },
+    {
+      "path": "Compatibility/Output/dl19.preferences.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9016620585ddf43a7b5628b791790433931c2d40",
+      "size": 64184,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/9016620585ddf43a7b5628b791790433931c2d40"
+    },
+    {
+      "path": "Compatibility/Output/dl19.umbrela_zeroshot.compatibility",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fc5ad5e6a82df57ec97d82f2abb4d58f78a38d8",
+      "size": 63644,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/1fc5ad5e6a82df57ec97d82f2abb4d58f78a38d8"
+    },
+    {
+      "path": "data/qrels.dl19-passage.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "031d19586a5278da3e16ea6998b0c8447cd99ed6",
+      "size": 187092,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/031d19586a5278da3e16ea6998b0c8447cd99ed6"
+    },
+    {
+      "path": "raw qrels/gpt-4o/umbrela/umbrela_dl19.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8eacad6f63a8cbd8852b6018fd1ff906a87c2e7",
+      "size": 177832,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/d8eacad6f63a8cbd8852b6018fd1ff906a87c2e7"
+    },
+    {
+      "path": "raw qrels/llama3.2/binary/binary_llama3.2_dl19.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665bd6db2b829c5acc62d98aea9d2847909c5696",
+      "size": 177832,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/665bd6db2b829c5acc62d98aea9d2847909c5696"
+    },
+    {
+      "path": "raw qrels/llama3.2/umbrela/umbrella_llama3.2_dl19.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1949b13f80f73b82dbc959dc9eaf7d557efd5a9d",
+      "size": 742367,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/1949b13f80f73b82dbc959dc9eaf7d557efd5a9d"
+    },
+    {
+      "path": "runs/dl19.ndcg_cut10",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d8750759759aead31d20554f4dcd6f8dc86029c",
+      "size": 42965,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/9d8750759759aead31d20554f4dcd6f8dc86029c"
+    },
+    {
+      "path": "runs/dl19/input.TUW19-p1-re.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5960c5596d8ae78a6b0d8fc291c0fc3a7b35ab3c",
+      "size": 10130523,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/5960c5596d8ae78a6b0d8fc291c0fc3a7b35ab3c"
+    },
+    {
+      "path": "runs/dl19/input.TUW19-p2-re.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8083e38fc27e55c3780e03bb310db2f8bb231b32",
+      "size": 10189125,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/8083e38fc27e55c3780e03bb310db2f8bb231b32"
+    },
+    {
+      "path": "runs/dl19/input.bm25base_p.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d85f51c9e052a7dc8fa4d7726f462aef17454c08",
+      "size": 8444716,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/d85f51c9e052a7dc8fa4d7726f462aef17454c08"
+    },
+    {
+      "path": "runs/dl19/input.bm25tuned_ax_p.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b62ed33c2a394d6704441bb0967f396a517020b",
+      "size": 9390005,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/7b62ed33c2a394d6704441bb0967f396a517020b"
+    },
+    {
+      "path": "runs/dl19/input.bm25tuned_prf_p.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2624cadd8380456a0fe064ba97d8ea190f1b734",
+      "size": 9529286,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/c2624cadd8380456a0fe064ba97d8ea190f1b734"
+    },
+    {
+      "path": "runs/dl19/input.idst_bert_p1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a928f8e3b14fc40e88fb5df569366568cc3166f",
+      "size": 11381571,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/8a928f8e3b14fc40e88fb5df569366568cc3166f"
+    },
+    {
+      "path": "runs/dl19/input.idst_bert_p2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0548dc7d1b9b3ca614832f3e469726b565f2420",
+      "size": 11354482,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/f0548dc7d1b9b3ca614832f3e469726b565f2420"
+    },
+    {
+      "path": "runs/dl19/input.ms_duet_passage.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c5a48a89c2d84f16e0d357845b525b76921144",
+      "size": 10233469,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/36c5a48a89c2d84f16e0d357845b525b76921144"
+    },
+    {
+      "path": "runs/dl19/input.srchvrs_ps_run1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a77ab9a37ce7a0f7dcebf73a32b9944dc590456b",
+      "size": 9001615,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/a77ab9a37ce7a0f7dcebf73a32b9944dc590456b"
+    },
+    {
+      "path": "runs/dl19/input.test1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1995054cd2c151dc25795f566813650fa9a90f1b",
+      "size": 6472371,
+      "url": "https://api.github.com/repos/Narabzad/llm-relevance-judgement-comparison/git/blobs/1995054cd2c151dc25795f566813650fa9a90f1b"
+    }
+  ],
+  "outcome_scores_computed": false
+}

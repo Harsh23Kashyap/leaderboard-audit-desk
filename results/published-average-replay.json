@@ -1,0 +1,110 @@
+{
+  "scope": "Post-score source diagnostic: released plot.py uses stored average rows; no upstream code executed.",
+  "audit_policy_or_primary_outcomes_changed": false,
+  "rows": [
+    {
+      "method": "binary",
+      "published_average_tau_b": 0.8691739150595357,
+      "paper_printed": 0.869,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.867867867867868,
+      "joined_systems": 37
+    },
+    {
+      "method": "exam_binary",
+      "published_average_tau_b": 0.7939858601235897,
+      "paper_printed": 0.794,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.7927927927927928,
+      "joined_systems": 37
+    },
+    {
+      "method": "exam_graded_max",
+      "published_average_tau_b": 0.8812040038492871,
+      "paper_printed": 0.881,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8768768768768769,
+      "joined_systems": 37
+    },
+    {
+      "method": "exam_graded_mean",
+      "published_average_tau_b": 0.8631588706646601,
+      "paper_printed": 0.863,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8618618618618619,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_all",
+      "published_average_tau_b": 0.8631588706646601,
+      "paper_printed": 0.863,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8618618618618619,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_all_strict",
+      "published_average_tau_b": 0.8571438262697844,
+      "paper_printed": 0.857,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8558558558558559,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_vital",
+      "published_average_tau_b": 0.8390986930851574,
+      "paper_printed": 0.839,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8408408408408409,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_vital_strict",
+      "published_average_tau_b": 0.8360911708877196,
+      "paper_printed": 0.836,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8348348348348349,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_weighted",
+      "published_average_tau_b": 0.8601513484672222,
+      "paper_printed": 0.86,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8588588588588588,
+      "joined_systems": 37
+    },
+    {
+      "method": "nuggets_weighted_strict",
+      "published_average_tau_b": 0.8240610820979681,
+      "paper_printed": 0.824,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.8228228228228228,
+      "joined_systems": 37
+    },
+    {
+      "method": "original",
+      "published_average_tau_b": 0.9533845365877952,
+      "paper_printed": 0.953,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.9519519519519519,
+      "joined_systems": 37
+    },
+    {
+      "method": "preferences",
+      "published_average_tau_b": 0.9112792258236655,
+      "paper_printed": 0.911,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.9069069069069069,
+      "joined_systems": 37
+    },
+    {
+      "method": "umbrela_zeroshot",
+      "published_average_tau_b": 0.920301792415979,
+      "paper_printed": 0.92,
+      "matches_printed_precision": true,
+      "frozen_per_topic_replay_tau_b": 0.918918918918919,
+      "joined_systems": 37
+    }
+  ]
+}
