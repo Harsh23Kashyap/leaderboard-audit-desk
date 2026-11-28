@@ -1,8 +1,16 @@
 {
-  "version": "0.5.11",
-  "license": null,
-  "project_urls": {
-    "Download": "https://github.com/terrierteam/pytrec_eval/releases",
-    "Homepage": "https://github.com/terrierteam/pytrec_eval"
-  }
+  "scope": "Runtime dependency provenance; not a research-data source or a new metric result.",
+  "installed_distribution": "pytrec-eval-terrier",
+  "installed_version": "0.5.10",
+  "installed_metadata_license": null,
+  "pinned_requirement": "pytrec-eval-terrier==0.5.10",
+  "earlier_registry_lookup": {
+    "version": "0.5.11",
+    "license": null,
+    "project_urls": {
+      "Download": "https://github.com/terrierteam/pytrec_eval/releases",
+      "Homepage": "https://github.com/terrierteam/pytrec_eval"
+    }
+  },
+  "registry_lookup_note": "This registry metadata describes version0.5.11, not the installed or measured evaluator. The study fixtures used the pinned0.5.10 distribution."
 }
