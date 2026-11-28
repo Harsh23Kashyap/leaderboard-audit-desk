@@ -12,5 +12,5 @@
       "Homepage": "https://github.com/terrierteam/pytrec_eval"
     }
   },
-  "registry_lookup_note": "This registry metadata describes version0.5.11, not the installed or measured evaluator. The study fixtures used the pinned0.5.10 distribution."
+  "registry_lookup_note": "This registry metadata describes version 0.5.11, not the installed or measured evaluator. The study fixtures used the pinned 0.5.10 distribution."
 }
