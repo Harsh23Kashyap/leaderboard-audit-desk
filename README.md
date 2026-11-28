@@ -2,7 +2,7 @@
 
 A fixed-budget audit of model relevance judgments, with actual released TREC DL19 judgments and retrieval runs. The application asks which query–document pairs deserve a human second look, then replays only the selected pairs' existing human grades.
 
-[Open the audit desk](https://harsh23kashyap.github.io/leaderboard-audit-desk/) · [Findings](FINDINGS.md) · [Frozen protocol](PROTOCOL.md) · [Reading coverage](SOURCE_COVERAGE.md)
+[Open the audit desk](https://harsh23kashyap.github.io/leaderboard-audit-desk/) · [Findings](FINDINGS.md) · [Frozen protocol](PROTOCOL.md) · [Reading coverage](SOURCE_COVERAGE.md) · [Validation](VALIDATION.md) · [Delivery](DELIVERY.md)
 
 The proposed disagreement × exposure rule missed its frozen target. At the nominal 5% review budget, its system-score error was 2.87 nDCG points, compared with 5.42 for disagreement alone. The paired interval includes zero, and the simpler exposure-only rule performed better at 1.29 points. The original model-based ordering was already perfect on this five-system cohort; the proposed audit introduced one rank disagreement. These are separate outcomes, and the page shows both.
 
