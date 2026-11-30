@@ -7,9 +7,9 @@ S.mkdir()
 for name in subprocess.check_output(['git','ls-files','-z','website'],cwd=R).decode().split('\0'):
  if not name: continue
  source=R/name; relative=source.relative_to(R/'website'); target=S/'original'/relative
- target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+ target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(subprocess.check_output(['git','show','HEAD:'+name],cwd=R))
  if relative.parts[0]=='fonts':
-  target=S/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+  target=S/relative;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(subprocess.check_output(['git','show','HEAD:'+name],cwd=R))
 raw=(R/'website/data.json').read_bytes();(S/'data.json').write_bytes(raw)
 sha=hashlib.sha256(raw).hexdigest()
 css=(R/'website/styles.css').read_text()+(R/'ui-src/review.css').read_text()
