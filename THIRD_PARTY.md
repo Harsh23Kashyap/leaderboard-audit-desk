@@ -1,6 +1,6 @@
 # Source and license boundaries
 
-Original implementation, authored application fixtures, diagrams, documentation and derived numerical analyses are released under MIT. Codex assisted the work. The shared local page editor was adapted from the owner's UI skill and previously validated portfolio implementation; it is not upstream benchmark code.
+Original implementation, authored application fixtures, diagrams, documentation and derived numerical analyses are released under MIT.  The shared local page editor was adapted from the owner's UI skill and previously validated portfolio implementation; it is not upstream benchmark code.
 
 The author artifact repository, `Narabzad/llm-relevance-judgement-comparison` at `6e526a0e6bac061bfdd7ebfeb2d7f6ef8ec0c4e3`, has no declared license. Its qrels, runs, compatibility files, code, READMEs and paper text are **not** redistributed. Public availability is not described as an open license. Source URLs and cryptographic hashes identify the local inputs; independently authored code and derived numeric scores are public. A full fresh rerun requires the reader to assess and obtain those upstream inputs separately.
 

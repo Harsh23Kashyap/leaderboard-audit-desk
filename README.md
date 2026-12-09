@@ -54,4 +54,4 @@ For a full local rerun, first review the upstream terms and obtain the pinned fi
 
 The page tools can change the displayed text and styles locally. Download exports a static visual snapshot; it does not package the live modules and data. Font URLs remain relative to the repository assets. It is not a substitute for downloading the repository. No edits are uploaded.
 
-Built by Harsh Kashyap with Codex assistance. This study is independent of the paper's authors and their institutions. Original code and documentation are MIT licensed; fonts retain their OFL notices. See [THIRD_PARTY.md](THIRD_PARTY.md).
+Built by Harsh Kashyap. This study is independent of the paper's authors and their institutions. Original code and documentation are MIT licensed; fonts retain their OFL notices. See [THIRD_PARTY.md](THIRD_PARTY.md).
