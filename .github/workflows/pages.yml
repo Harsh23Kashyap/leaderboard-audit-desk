@@ -1,14 +1,12 @@
-name: Validate and publish
+name: Validate original study
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: original-validation
   cancel-in-progress: false
 jobs:
   validate:
@@ -27,23 +25,3 @@ jobs:
       - run: python src/validate_results.py
       - run: python scripts/build_site.py
       - run: python scripts/check_site.py
-      - name: Stage website assets only
-        run: |
-          mkdir _site
-          cp website/index.html website/app.mjs website/toy.mjs website/data.json website/cases.json website/favicon.svg _site/
-          cp -R website/fonts _site/fonts
-          cp -R website/figures _site/figures
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-  deploy:
-    needs: validate
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4

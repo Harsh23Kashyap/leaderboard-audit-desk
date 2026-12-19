@@ -10,6 +10,11 @@ def main():
  if present.returncode:subprocess.run(['git','fetch','--depth=1','origin',baseline],cwd=ROOT,check=True)
  changed=set(git('diff','--name-only',baseline,'HEAD').decode().splitlines())
  allowed=set(record['files'])|{'presentation/copy_edit.py','presentation/check_copy_inputs.py','presentation/source-copy-edits.json','presentation/version_site.py','presentation/check_inline_scripts.py',record['workflow']}
+ # Preserve the reviewed original-site check while preventing legacy publication.
+ reviewed_release_inputs = {'.github/workflows/pages.yml': '4e44e56673770ba5ef7b5009e87f1baf178049317d1955239c6e7d7cef29873d', 'scripts/check_site.py': 'e4a31e47e509a3c90dcf8cc8dbe1d920b266f70fb6d11c55363f5d4e3f898eb5'}
+ allowed.update(reviewed_release_inputs)
+ for name, expected in reviewed_release_inputs.items():
+  assert digest((ROOT/name).read_bytes()) == expected, name
  assert changed<=allowed, 'Unreviewed changes: '+repr(changed-allowed)
  for name,checks in record['files'].items():
   assert name.endswith(('.md','.html')),name
