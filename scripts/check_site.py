@@ -19,7 +19,8 @@ class Markup(HTMLParser):
 markup = Markup(); markup.feed(html)
 assert markup.mains == 1 and markup.styles == 1
 assert '<!--PAGE_STYLES-->' not in html and '<!--EDITOR-->' not in html
-assert 'Codex assistance' in html and 'Target missed' in html
+assert 'Target missed' in html
+assert 'Codex assistance' not in html, 'site still credits an AI assistant'
 assert 'aria-describedby="editor-help"' in html
 assert 'getElementById("ui-page-styles")' in html
 assert not re.search(r'/Users/|localhost:|file://|hf_[A-Za-z0-9]+|ghp_[A-Za-z0-9]+', html)
