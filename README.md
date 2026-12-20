@@ -26,6 +26,9 @@ Read [POST_SCORE_FIXES.md](POST_SCORE_FIXES.md) for the repeated CSV-header pars
 
 Python 3.11 and Node 22 are sufficient for the public package.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
