@@ -16,6 +16,12 @@ with tempfile.TemporaryDirectory() as d:
  for p in sorted(original.rglob('*')):
   if p.is_file():
    dest=root/p.relative_to(original);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+updated_index=root/'upgraded/index.html'
+updated_html=updated_index.read_text()
+old_link='href="original/#results"'
+assert updated_html.count(old_link)==1
+assert re.search(r'<section\b[^>]*\bid="evidence"', (original/'index.html').read_text())
+updated_index.write_text(updated_html.replace(old_link,'href="../original/#evidence"'))
 for p in root.rglob('index.html'):
  rel=str(p.relative_to(root).parent);back=posixpath.relpath('.',rel);new=posixpath.relpath('upgraded/',rel)
  nav=f'<nav aria-label="Website versions" style="padding:1rem;text-align:center;font:inherit"><a href="{back}/">Original version</a> · <a href="{new}/">Updated version</a></nav>'
