@@ -124,6 +124,43 @@ def visible_focus(source):
     style='<style id="study-focus-visibility">\n@layer study-focus-visibility {\n  :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {\n    outline: 2px solid #ffffff !important;\n    outline-offset: 2px !important;\n    box-shadow: 0 0 0 4px #24342d !important;\n  }\n}\n</style>\n'
     return source[:parser.head_end]+style+source[parser.head_end:]
 
+def review_layout(source, page):
+    if page in (Path("index.html"), Path("original/index.html")):
+        css = """@media (max-width: 400px) {
+  .controls .policy-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .policy-list label,
+  .toy-controls,
+  .toy-controls label,
+  .source-band > div,
+  .source-number {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .toy-controls label {
+    overflow: clip;
+    overflow-clip-margin: 4px;
+  }
+
+  .toy-controls select {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+"""
+        source = source.replace("</head>", '<style id="audit-narrow-layout">\n' + css + '</style>\n</head>', 1)
+        source = source.replace("<h1>Review<br>the judge.</h1>", "<h1>Audit the <br>judges.</h1>", 1)
+        source = source.replace("A second judge was not a clear win.", "The second judge gave mixed results.", 1)
+    if page == Path("upgraded/index.html"):
+        source = source.replace("The stronger control stays in view.", "Exposure-only preserved the reference order", 1)
+    return source
+
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def main():
@@ -132,7 +169,8 @@ def main():
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
-        if path.name == "index.html": new=visible_focus(new)
+        if path.name == "index.html":
+            new=review_layout(visible_focus(new), path.relative_to(root))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
