@@ -1,5 +1,7 @@
 # Ranking Audit Desk
 
+[Interactive review](https://harsh23kashyap.github.io/leaderboard-audit-desk/upgraded/)
+
 A fixed-budget audit of model relevance judgments, with actual released TREC DL19 judgments and retrieval runs. The application asks which query–document pairs deserve a human second look, then replays only the selected pairs' existing human grades.
 
 [Open the audit desk](https://harsh23kashyap.github.io/leaderboard-audit-desk/) · [Findings](FINDINGS.md) · [Frozen protocol](PROTOCOL.md) · [Reading coverage](SOURCE_COVERAGE.md) · [Validation](VALIDATION.md) · [Delivery](DELIVERY.md)
