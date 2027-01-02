@@ -171,6 +171,9 @@ def main():
         old=path.read_text();new=CopyEditor(old).edited()
         if path.name == "index.html":
             new=review_layout(visible_focus(new), path.relative_to(root))
+            if 'class="skip" href="#desk"' in new:
+                target='<section class="section" id="desk">'
+                new=new.replace(target, '<section class="section" id="desk" tabindex="-1">', 1)
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
